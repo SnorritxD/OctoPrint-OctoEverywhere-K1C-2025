@@ -73,3 +73,14 @@ We love to hear from you! Please submit bugs or feedback on our [Discord server]
 
 Feel free to fork, hack, slash, and PR code! OctoEverywhere is made for the maker community; we appreciate any ideas or help we can get!
 
+## Upstream source, fork status and license
+
+This repository is a K1C 2025 adaptation of **OctoEverywhere**, originally developed by [QuinnDamerell](https://github.com/QuinnDamerell/OctoPrint-OctoEverywhere).
+
+- Upstream project: https://github.com/QuinnDamerell/OctoPrint-OctoEverywhere
+- Upstream license: **GNU Affero General Public License v3.0 (AGPL-3.0)**.
+- The upstream license text is retained in this repository's LICENSE file.
+- K1C 2025-specific changes are maintained in this fork and are not an official OctoEverywhere release.
+
+The AGPL-3.0 terms and original copyright notices continue to apply to the upstream-derived code. Keep the source and license notices with distributed copies and consult the LICENSE file for the full terms.
+
