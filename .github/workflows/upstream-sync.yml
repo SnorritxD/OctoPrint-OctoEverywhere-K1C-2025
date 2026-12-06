@@ -1,0 +1,29 @@
+name: Upstream Sync
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # Elke maandagochtend om 06:00 UTC
+  workflow_dispatch: # Zodat je ook handmatig kunt testen via 'Run workflow'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync_latest_from_upstream:
+    name: Sync van originele OctoEverywhere
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Fork ophalen
+        uses: actions/checkout@v4
+
+      - name: Pull Request aanmaken bij nieuwe upstream updates
+        uses: aormsby/Fork-Sync-With-Upstream-action@v3.4
+        with:
+          upstream_sync_repo: QuinnDamerell/OctoPrint-OctoEverywhere
+          upstream_sync_branch: master # Let op: controleer of je fork-branch 'main' of 'master' heet
+          target_sync_branch: master
+          target_repo_token: ${{ secrets.GITHUB_TOKEN }}
+          create_pull_request: true
+          pull_request_title: 'chore(upstream): sync updates van OctoEverywhere'
