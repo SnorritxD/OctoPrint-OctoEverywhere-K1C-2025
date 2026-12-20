@@ -37,7 +37,7 @@ jobs:
 
       # A local build needs no registry credentials, including on Dependabot PRs.
       - name: Build Docker image
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v7
         with:
           context: .
           platforms: ${{ matrix.platform }}
